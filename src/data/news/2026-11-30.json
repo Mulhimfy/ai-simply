@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-30",
+  "fetchedAt": "2026-11-30T20:53:37.051Z",
+  "items": [
+    {
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "date": "2026-11-30T15:32:52-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "date": "Mon, 30 Nov 2026 20:13:36 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "date": "2026-11-30T14:14:07-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "date": "Mon, 30 Nov 2026 18:19:07 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "date": "Mon, 30 Nov 2026 18:02:03 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "date": "Mon, 30 Nov 2026 17:22:08 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "date": "Mon, 30 Nov 2026 16:40:30 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "link": "https://huggingface.co/blog/allenai/olmicro",
+      "date": "Mon, 30 Nov 2026 16:17:39 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "date": "2026-11-30T10:15:41-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "date": "2026-11-30T10:10:04-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "date": "Mon, 30 Nov 2026 15:10:01 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "date": "Mon, 30 Nov 2026 14:40:03 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "link": "https://huggingface.co/blog/nvidia/autofa",
+      "date": "Mon, 30 Nov 2026 13:56:10 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+      "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "date": "Mon, 30 Nov 2026 13:10:00 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "date": "Mon, 30 Nov 2026 13:00:00 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "date": "Mon, 30 Nov 2026 11:16:32 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "date": "Mon, 30 Nov 2026 08:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+      "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "date": "Mon, 30 Nov 2026 07:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+      "link": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+      "date": "Sat, 28 Nov 2026 14:00:01 +0000",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
+      "link": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
+      "date": "Fri, 27 Nov 2026 14:00:01 +0000",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
+      "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
+      "date": "Fri, 27 Nov 2026 07:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
+      "link": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
+      "date": "Wed, 25 Nov 2026 16:47:14 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "Why Does Voice AI Still Struggle With Kenyans’ Speech?",
+      "link": "https://spectrum.ieee.org/swahili-speech-recognition",
+      "date": "Tue, 24 Nov 2026 12:00:03 +0000",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "title": "Meet Shepherd, the Meta-Agent Keeping Rogue AI in Check",
+      "link": "https://spectrum.ieee.org/ai-agent-manager",
+      "date": "Thu, 19 Nov 2026 15:00:03 +0000",
+      "source": "IEEE Spectrum"
+    }
+  ]
+}
