@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-03",
+  "fetchedAt": "2026-12-03T08:36:35.058Z",
+  "items": [
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "date": "Thu, 03 Dec 2026 05:01:31 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "date": "Thu, 03 Dec 2026 00:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+      "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "date": "Wed, 02 Dec 2026 19:38:13 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "date": "Wed, 02 Dec 2026 19:21:36 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "date": "2026-12-02T14:01:43-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "How renewables can work together for cheaper power",
+      "link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "date": "Wed, 02 Dec 2026 17:01:00 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+      "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+      "date": "Wed, 02 Dec 2026 16:53:30 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "The Proof That Shook Mathematics",
+      "link": "https://spectrum.ieee.org/riemann-ai-proof",
+      "date": "Wed, 02 Dec 2026 16:00:01 +0000",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "date": "2026-12-02T11:00:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
+      "date": "Wed, 02 Dec 2026 15:59:23 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "date": "Wed, 02 Dec 2026 15:06:47 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "date": "2026-12-02T09:30:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "date": "Wed, 02 Dec 2026 13:10:00 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "date": "2026-12-02T07:27:57-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+      "date": "Wed, 02 Dec 2026 11:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "date": "Wed, 02 Dec 2026 10:00:00 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "link": "https://huggingface.co/blog/voice-code-bench",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "date": "Tue, 01 Dec 2026 19:17:08 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+      "link": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+      "date": "Tue, 01 Dec 2026 16:30:02 +0000",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "title": "Building the next cognitive network",
+      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "date": "Tue, 01 Dec 2026 15:00:00 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "date": "Mon, 30 Nov 2026 22:19:21 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "date": "Mon, 30 Nov 2026 22:07:30 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+      "link": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+      "date": "Sat, 28 Nov 2026 14:00:01 +0000",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
+      "link": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
+      "date": "Fri, 27 Nov 2026 14:00:01 +0000",
+      "source": "IEEE Spectrum"
+    }
+  ]
+}
