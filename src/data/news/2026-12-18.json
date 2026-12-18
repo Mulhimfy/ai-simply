@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-18",
+  "fetchedAt": "2026-12-18T13:34:36.109Z",
+  "items": [
+    {
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "date": "Fri, 18 Dec 2026 13:10:00 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "date": "Fri, 18 Dec 2026 12:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "date": "Fri, 18 Dec 2026 11:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+      "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+      "date": "Fri, 18 Dec 2026 10:30:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Why people aren’t always onboard with longevity research",
+      "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "date": "Fri, 18 Dec 2026 10:00:00 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "The shocking methane math of the data center boom",
+      "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "date": "Fri, 18 Dec 2026 10:00:00 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "date": "Fri, 18 Dec 2026 05:00:13 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "date": "2026-12-17T21:01:55-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "date": "2026-12-17T16:56:23-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "date": "Thu, 17 Dec 2026 21:45:45 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "date": "Thu, 17 Dec 2026 21:19:42 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "date": "Thu, 17 Dec 2026 19:24:18 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "date": "Thu, 17 Dec 2026 19:18:22 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "date": "2026-12-17T13:53:08-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "date": "Thu, 17 Dec 2026 18:30:17 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "date": "2026-12-17T13:12:25-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "date": "Thu, 17 Dec 2026 17:52:43 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+      "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+      "date": "Thu, 17 Dec 2026 14:00:01 +0000",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "date": "Thu, 17 Dec 2026 12:00:05 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "date": "Wed, 16 Dec 2026 18:47:34 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "The Solution to AI Slop Code May Be Formal Verification",
+      "link": "https://spectrum.ieee.org/formal-verification-code",
+      "date": "Wed, 16 Dec 2026 16:00:02 +0000",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
+      "link": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
+      "date": "Tue, 15 Dec 2026 13:00:01 +0000",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "date": "Tue, 15 Dec 2026 09:00:02 +0000",
+      "source": "IEEE Spectrum"
+    }
+  ]
+}
