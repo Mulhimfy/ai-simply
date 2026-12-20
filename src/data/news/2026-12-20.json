@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-20",
+  "fetchedAt": "2026-12-20T13:00:01.027Z",
+  "items": [
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "date": "2026-12-20T06:59:15-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "date": "Sun, 20 Dec 2026 10:30:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "date": "2026-12-19T10:00:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "link": "https://spectrum.ieee.org/california-deepfake-law",
+      "date": "Sat, 19 Dec 2026 14:00:01 +0000",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "date": "2026-12-19T09:00:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "date": "2026-12-19T08:00:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "date": "Sat, 19 Dec 2026 13:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "date": "Sat, 19 Dec 2026 11:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "date": "Fri, 18 Dec 2026 21:59:31 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "date": "Fri, 18 Dec 2026 17:59:32 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "date": "Fri, 18 Dec 2026 17:00:22 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "date": "Fri, 18 Dec 2026 16:33:45 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "date": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "date": "Fri, 18 Dec 2026 13:10:00 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Why people aren’t always on board with longevity research",
+      "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "date": "Fri, 18 Dec 2026 10:00:00 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "The shocking methane math of the data center boom",
+      "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "date": "Fri, 18 Dec 2026 10:00:00 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "date": "Fri, 18 Dec 2026 05:00:13 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "date": "Thu, 17 Dec 2026 19:24:18 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "date": "Thu, 17 Dec 2026 18:30:17 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "date": "Thu, 17 Dec 2026 17:52:43 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+      "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+      "date": "Thu, 17 Dec 2026 14:00:01 +0000",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "title": "The Solution to AI Slop Code May Be Formal Verification",
+      "link": "https://spectrum.ieee.org/formal-verification-code",
+      "date": "Wed, 16 Dec 2026 16:00:02 +0000",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
+      "link": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
+      "date": "Tue, 15 Dec 2026 13:00:01 +0000",
+      "source": "IEEE Spectrum"
+    }
+  ]
+}
