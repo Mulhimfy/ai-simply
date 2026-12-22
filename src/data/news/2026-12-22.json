@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-22",
+  "fetchedAt": "2026-12-22T15:03:35.306Z",
+  "items": [
+    {
+      "title": "AI’s Next New Thing Could Be an Old Idea",
+      "link": "https://spectrum.ieee.org/recurrent-neural-network",
+      "date": "Tue, 22 Dec 2026 14:00:01 +0000",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "date": "Tue, 22 Dec 2026 13:10:00 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "date": "Tue, 22 Dec 2026 11:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Meta Muses can now talk to each other",
+      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "date": "2026-12-22T05:41:22-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "AI in science: 5 existential questions, answered",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "date": "Tue, 22 Dec 2026 10:00:00 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "MIT Technology Review’s most popular stories of 2026",
+      "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "date": "Tue, 22 Dec 2026 10:00:00 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "date": "2026-12-21T18:05:26-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "date": "Mon, 21 Dec 2026 21:52:38 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "date": "Mon, 21 Dec 2026 21:44:38 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "When AI can outthink us, what still makes humans special?",
+      "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "date": "Mon, 21 Dec 2026 21:08:03 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "date": "Mon, 21 Dec 2026 20:29:59 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "date": "Mon, 21 Dec 2026 19:26:41 +0000",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "date": "2026-12-21T14:00:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "date": "Mon, 21 Dec 2026 18:12:39 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "date": "Mon, 21 Dec 2026 17:08:49 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "The Top 6 Tech Policy Stories of 2026",
+      "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+      "date": "Mon, 21 Dec 2026 16:00:02 +0000",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "date": "2026-12-21T10:00:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "date": "Mon, 21 Dec 2026 12:00:51 +0000",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+      "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+      "date": "Mon, 21 Dec 2026 12:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Why People Hate Data Centers This Time Around",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "date": "Mon, 21 Dec 2026 11:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "link": "https://spectrum.ieee.org/california-deepfake-law",
+      "date": "Sat, 19 Dec 2026 14:00:01 +0000",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "date": "Thu, 17 Dec 2026 19:24:18 GMT",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+      "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+      "date": "Thu, 17 Dec 2026 14:00:01 +0000",
+      "source": "IEEE Spectrum"
+    }
+  ]
+}
